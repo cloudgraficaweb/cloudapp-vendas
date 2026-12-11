@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "title": "",
+  "title": "Novidade chegando!",
   "message": [
     {
-      "text": "Mantenha o programa atualizado para receber melhorias e correções.",
+      "text": "Em 1º de janeiro de 2027 chega a nova versão do programa, totalmente reescrito: mais rápido, mais leve e mais estável. Seus dados atuais serão mantidos, sem precisar refazer nada.",
       "url": ""
     }
   ],
